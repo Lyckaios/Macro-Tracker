@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Macro tracker</title>
+<meta name="description" content="A private, offline food, macro and workout log. Your data never leaves your device.">
+<meta name="theme-color" content="#0E8A76">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Macros">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<div class="fabwrap"><div><button class="fab" id="fab" type="button"></button></div></div>
+<nav class="nav" aria-label="Sections"><div id="tabs"></div></nav>
+<div id="layer"></div>
+<noscript><p style="padding:24px">Macro tracker needs JavaScript to run. It makes no network requests.</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>
